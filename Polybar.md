@@ -9,6 +9,7 @@ The first one is a script module.
 
 exec = find | wc -l 
 #Shows text, that should give you the output of the command in exec. 
-label %output:0.60:...%``` 
+label %output:0.60:...%
+```
 
-**This is the basic formatting for making a script**
+**This is the basic format of making a script.
