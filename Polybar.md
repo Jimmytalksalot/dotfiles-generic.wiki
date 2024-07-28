@@ -31,7 +31,7 @@ This is a basic example of making a custom text module.
 
 SO now, how do we use this in the process of making a module? Well now that we know how to, let's cover the modules used in the rice.
 
-
+# Modules
 
 **User** 
 
