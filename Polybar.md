@@ -12,4 +12,4 @@ exec = find | wc -l
 label %output:0.60:...%
 ```
 
-**This is the basic format of making a script.
+**This is the basic format of making a script.**
